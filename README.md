@@ -18,4 +18,11 @@ Full source code: HTML, CSS, JS, and backend server files (.html, .css, .js)
 Live playable build (https://memory-game-puce-mu.vercel.app/)
 Game assets (card images, UI icons, background video)
 
+## Server configuration
+The server reads its settings from environment variables, so no password lives in the code. Requires Node.js 20.12 or newer.
 
+1. In `servidor-jogo`, copy `.env.example` to `.env`
+2. Set `DATABASE_URL` to your PostgreSQL database
+3. Run `node index.js`
+
+The `.env` file is ignored by git. On a hosting service, set the same variables in its dashboard instead.

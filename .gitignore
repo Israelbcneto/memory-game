@@ -1,0 +1,4 @@
+# Valores reais ficam só na máquina. O modelo .env.example é versionado.
+.env
+.env.*
+!.env.example
